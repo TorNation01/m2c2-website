@@ -17,7 +17,7 @@ export function organizationSchema() {
       addressRegion: "WA",
       addressCountry: "AU",
     },
-    sameAs: [SITE.github, SITE.githubRepo],
+    sameAs: [SITE.github, SITE.githubRepo, SITE.docsUrl],
   };
 }
 

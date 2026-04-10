@@ -7,6 +7,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Documentation",
   description: `Official ${SITE.name} documentation — setup, licensing, and integrations.`,
   path: "/docs",
+  canonicalUrl: SITE.docsUrl,
 });
 
 export default function DocsPage() {

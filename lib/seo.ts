@@ -8,6 +8,8 @@ export type BuildMetadataInput = {
   description: string;
   /** Path starting with / */
   path: string;
+  /** Absolute canonical + Open Graph URL (e.g. external docs site) */
+  canonicalUrl?: string;
   /** Use full title string; root layout title.template is not applied */
   titleAbsolute?: boolean;
   openGraphTitle?: string;
@@ -26,6 +28,7 @@ export function buildMetadata({
   title,
   description,
   path,
+  canonicalUrl,
   titleAbsolute = false,
   openGraphTitle,
   openGraphType = "website",
@@ -33,7 +36,8 @@ export function buildMetadata({
   ogImagePath = "/opengraph-image",
   noIndex = false,
 }: BuildMetadataInput): Metadata {
-  const canonical = `${base}${path === "" ? "/" : path}`;
+  const canonical =
+    canonicalUrl ?? `${base}${path === "" ? "/" : path}`;
   const ogUrl = canonical;
   const imageUrl = ogImagePath.startsWith("http") ? ogImagePath : `${base}${ogImagePath.startsWith("/") ? "" : "/"}${ogImagePath}`;
 

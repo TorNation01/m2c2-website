@@ -9,7 +9,11 @@ import { SITE } from "@/lib/site";
 import { Button } from "@/app/components/ui/Button";
 import { MoneyBackModal } from "@/app/components/trust/MoneyBackModal";
 
-const columns = [
+type FooterColumnLink =
+  | { href: string; label: string; external?: false }
+  | { href: string; label: string; external: true };
+
+const columns: { title: string; links: FooterColumnLink[] }[] = [
   {
     title: "Product",
     links: [
@@ -17,6 +21,7 @@ const columns = [
       { href: "/pricing", label: "Pricing" },
       { href: "/compare", label: "Compare" },
       { href: "/addons", label: "Addons" },
+      { href: SITE.docsUrl, label: "Documentation", external: true },
     ],
   },
   {
@@ -148,13 +153,24 @@ export function Footer() {
                 </h3>
                 <ul className="mt-4 space-y-2">
                   {col.links.map((link) => (
-                    <li key={link.href}>
-                      <Link
-                        href={link.href}
-                        className="text-sm text-[var(--color-text-secondary)] transition-colors hover:text-[var(--color-primary)]"
-                      >
-                        {link.label}
-                      </Link>
+                    <li key={`${link.href}-${link.label}`}>
+                      {link.external ? (
+                        <a
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm text-[var(--color-text-secondary)] transition-colors hover:text-[var(--color-primary)]"
+                        >
+                          {link.label}
+                        </a>
+                      ) : (
+                        <Link
+                          href={link.href}
+                          className="text-sm text-[var(--color-text-secondary)] transition-colors hover:text-[var(--color-primary)]"
+                        >
+                          {link.label}
+                        </Link>
+                      )}
                     </li>
                   ))}
                 </ul>

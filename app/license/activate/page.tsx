@@ -93,7 +93,7 @@ export default function LicenseActivatePage() {
           href={docsLicenseUrl}
           className="mt-4 inline-flex text-sm font-semibold text-[var(--color-primary)] hover:underline"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
         >
           Open license setup docs →
         </a>

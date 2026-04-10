@@ -18,7 +18,7 @@ const hardwarePreview = [
     name: "DIY Builder",
     priceLabel: "BYO hardware",
     blurb: "Download M2C2, flash an SD card, and pair your own Raspberry Pi 4 + display. Perfect if you already have kit.",
-    href: "/docs",
+    href: SITE.docsUrl,
     highlights: ["Full setup docs", "Works with Pro trial", "Community templates"],
   },
   ...PRODUCTS.map((p) => ({
@@ -29,7 +29,7 @@ const hardwarePreview = [
     href: `/store/${p.slug}`,
     highlights: p.includes.slice(0, 3),
   })),
-] as const;
+];
 
 function FeatureLine({ ok, children }: { ok: boolean; children: React.ReactNode }) {
   return (
@@ -155,7 +155,9 @@ export function PricingPageClient({ layoutVariant = "classic" }: { layoutVariant
               Core widgets, Piper, calendar, and community support. No card required.
             </p>
             <Link
-              href="/docs"
+              href={SITE.docsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-5 inline-flex w-full items-center justify-center rounded-[var(--radius-button)] border border-[var(--color-border)] py-3 text-sm font-semibold text-[var(--color-text)] hover:border-[var(--color-border-glow)]"
             >
               Download Free
@@ -226,7 +228,9 @@ function SoftwareTiers({ layoutVariant }: { layoutVariant: "classic" | "compact"
           <FeatureLine ok={false}>Multi-mirror</FeatureLine>
         </ul>
         <Link
-          href="/docs"
+          href={SITE.docsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-8 flex w-full items-center justify-center rounded-[var(--radius-button)] border border-[var(--color-border)] bg-[var(--color-surface)] py-3 text-sm font-semibold text-[var(--color-text)] transition-colors hover:border-[var(--color-border-glow)]"
         >
           Download Free
@@ -371,6 +375,9 @@ function HardwareKitsSection() {
             </ul>
             <Link
               href={kit.href}
+              {...(kit.href.startsWith("http")
+                ? { target: "_blank" as const, rel: "noopener noreferrer" as const }
+                : {})}
               className="mt-6 text-center text-sm font-semibold text-[var(--color-primary)] hover:underline"
             >
               See full details →

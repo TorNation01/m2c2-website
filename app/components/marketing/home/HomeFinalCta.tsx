@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { CtaLink } from "@/app/components/ui/Button";
+import { SITE } from "@/lib/site";
 
 const trust = [
   { icon: "🔒", text: "Secure checkout" },
@@ -55,7 +56,9 @@ export function HomeFinalCta() {
             Shop Kits
           </CtaLink>
           <Link
-            href="/docs"
+            href={SITE.docsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex min-h-[52px] w-full min-w-[200px] items-center justify-center rounded-[var(--radius-button)] border border-white/20 bg-white/5 px-10 py-3.5 text-base font-semibold text-white backdrop-blur-sm transition-colors hover:border-[var(--color-border-glow)] hover:bg-white/10 sm:w-auto"
           >
             Download Free

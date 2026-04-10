@@ -34,3 +34,11 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## M2C2 product documentation
+
+End-user and developer docs for M2C2 live on the external documentation site (linked from the app navigation):
+
+- [https://m2c2-docs.anakatechllc.com](https://m2c2-docs.anakatechllc.com)
+
+The marketing site also exposes `/docs` as a redirect to that URL for backwards-compatible bookmarks.

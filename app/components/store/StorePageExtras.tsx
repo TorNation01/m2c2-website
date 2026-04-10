@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Button } from "@/app/components/ui/Button";
 import { CtaLink } from "@/app/components/ui/Button";
+import { SITE } from "@/lib/site";
 import { useCartStore } from "@/stores/cart-store";
 
 export function StorePageExtras({
@@ -67,7 +68,9 @@ export function StorePageExtras({
         </p>
         <div className="mt-6 flex flex-wrap gap-4">
           <a
-            href="/docs"
+            href={SITE.docsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center justify-center rounded-[var(--radius-button)] border border-[var(--color-border-glow)] bg-[var(--color-surface)] px-6 py-3 text-sm font-semibold text-[var(--color-text)] hover:border-[var(--color-primary)]"
           >
             Download Parts List (PDF)

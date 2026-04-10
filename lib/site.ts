@@ -1,3 +1,5 @@
+import { DOCS_URL } from "@/app/config/brand";
+
 export const SITE = {
   name: "M2C2",
   company: "Anakatech",
@@ -7,7 +9,7 @@ export const SITE = {
   taglineSecondary: "The smart mirror that actually knows you.",
   origin: "Perth, Western Australia",
   url: "https://anakatech.com",
-  docsUrl: "https://docs.anakatech.com",
+  docsUrl: DOCS_URL,
   github: "https://github.com/TorNation01",
   /** Primary public repo — update if your canonical repo differs */
   githubRepo: "https://github.com/TorNation01/m2c2",

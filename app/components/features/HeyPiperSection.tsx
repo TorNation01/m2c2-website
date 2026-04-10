@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { SITE } from "@/lib/site";
 
 const commands = [
   "Add milk to the shopping list",
@@ -80,7 +81,9 @@ export function HeyPiperSection() {
 
         <p className="mt-8 text-center">
           <Link
-            href="/docs"
+            href={SITE.docsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-sm font-semibold text-[var(--color-primary)] transition-colors hover:text-[var(--color-accent)] hover:underline"
           >
             See all voice commands →
