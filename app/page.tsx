@@ -1,6 +1,7 @@
 import dynamic from "next/dynamic";
 import { headers } from "next/headers";
 import type { Metadata } from "next";
+import { HomeDemoSection } from "./components/marketing/HomeDemoSection";
 import { HomeHero } from "./components/marketing/home/HomeHero";
 import { HomeAddonsBand } from "./components/marketing/home/HomeAddonsBand";
 import { HomeFinalCta } from "./components/marketing/home/HomeFinalCta";
@@ -23,7 +24,7 @@ const HomeTestimonials = dynamic(
 export const metadata: Metadata = buildMetadata({
   title: `${SITE.name} — The Smart Mirror That Knows Your Family | ${SITE.company}`,
   titleAbsolute: true,
-  description: `${SITE.taglineSecondary} Local AI, face profiles, smart home hub — built in Perth. One-time pricing, no subscriptions.`,
+  description: `${SITE.taglineSecondary} Swipe keyboard, multi-dashboard pages, Raspberry Pi smart display — bedside & kitchen friendly. Voice controlled home display, touchscreen home dashboard. Perth. One-time pricing.`,
   path: "/",
 });
 
@@ -36,6 +37,7 @@ export default async function HomePage() {
     <>
       <TrackOnMount event="AB Assignment" props={{ hero: heroVariant, cta: ctaVariant }} />
       <HomeHero heroVariant={heroVariant} ctaVariant={ctaVariant} />
+      <HomeDemoSection />
       <HomeLogoBar />
       <HomeProblem />
       <HomeSolution />

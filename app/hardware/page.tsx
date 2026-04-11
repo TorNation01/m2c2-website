@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { HardwareScreenSizes } from "@/app/components/hardware/HardwareScreenSizes";
 import { GlassCard } from "@/app/components/ui/GlassCard";
 import { CtaLink } from "@/app/components/ui/Button";
 import { formatAud, KITS } from "@/lib/catalog";
@@ -122,6 +123,8 @@ export default function HardwarePage() {
           </GlassCard>
         ))}
       </div>
+
+      <HardwareScreenSizes />
 
       <section className="mt-20 rounded-[var(--radius-card)] border border-[var(--color-border-glow)] bg-[var(--color-bg-secondary)] p-8 sm:p-10">
         <h2 className="font-display text-2xl font-bold text-[var(--color-text)]">DIY vs Starter Kit</h2>

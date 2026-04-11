@@ -9,7 +9,7 @@ export const metadata: Metadata = buildMetadata({
   title: "M2C2 Pricing — One-Time Price, No Subscriptions",
   titleAbsolute: true,
   description:
-    "M2C2 software: Free, Pro ($49 one-time), Family ($89), Developer ($149/yr). Hardware kits from Perth. No monthly fees — pay once, use forever.",
+    "M2C2 Pro includes swipe keyboard, multi-dashboard pages, widget customisation & more — Free, Pro ($49), Family ($89), Developer. Hardware from Perth. No subscriptions.",
   path: "/pricing",
 });
 

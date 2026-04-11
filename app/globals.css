@@ -44,6 +44,15 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
+@keyframes m2c2-clock-seconds {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 @keyframes home-marquee {
   from {
     transform: translateX(0);
@@ -55,6 +64,31 @@ body {
 
 .animate-home-marquee {
   animation: home-marquee 45s linear infinite;
+}
+
+.animate-m2c2-seconds {
+  transform-origin: center;
+  animation: m2c2-clock-seconds 60s linear infinite;
+}
+
+@keyframes m2c2-swipe-trail {
+  0% {
+    stroke-dashoffset: 120;
+    opacity: 0.35;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.9;
+  }
+}
+
+.animate-m2c2-swipe-trail {
+  stroke-dasharray: 140;
+  stroke-dashoffset: 120;
+  animation: m2c2-swipe-trail 2.8s ease-in-out infinite;
 }
 
 @keyframes features-voice-ticker {
@@ -129,6 +163,14 @@ body {
   }
 
   .animate-ken-burns {
+    animation: none;
+  }
+
+  .animate-m2c2-seconds {
+    animation: none;
+  }
+
+  .animate-m2c2-swipe-trail {
     animation: none;
   }
 }

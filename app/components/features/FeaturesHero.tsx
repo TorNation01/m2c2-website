@@ -3,13 +3,14 @@
 import { motion } from "framer-motion";
 
 const pills = [
+  { id: "gesture-keyboard", label: "Swipe type" },
+  { id: "multi-dashboard", label: "Layouts" },
+  { id: "widgets", label: "Widgets" },
   { id: "hey-piper", label: "Voice" },
   { id: "family", label: "Family" },
   { id: "smart-home", label: "Smart Home" },
-  { id: "kids", label: "Kids" },
-  { id: "mobile", label: "Mobile" },
+  { id: "dashboard-gallery", label: "Gallery" },
   { id: "privacy", label: "Privacy" },
-  { id: "addons", label: "Addons" },
 ] as const;
 
 export function FeaturesHero() {
@@ -62,7 +63,7 @@ export function FeaturesHero() {
           ))}
         </motion.nav>
         <p className="mt-6 text-sm text-[var(--color-text-muted)]">
-          Scroll for Daily content, Photo frame &amp; Wellness below.
+          Swipe keyboard, layouts, gallery &amp; more — scroll for voice, family, mobile, and wellness.
         </p>
       </div>
     </section>

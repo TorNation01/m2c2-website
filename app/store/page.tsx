@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
   title: "M2C2 Shop — Kits & Accessories | Ships from Perth",
   titleAbsolute: true,
   description:
-    "M2C2 hardware kits — Starter, Pro, Family, and Touch. Add-ons and accessories. Secure checkout; ships from Perth.",
+    "M2C2 Bedside Kit, Starter, Pro, Family, Touch — Raspberry Pi smart display bundles. Add-ons & checkout; ships from Perth.",
   path: "/store",
 });
 

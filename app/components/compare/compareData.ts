@@ -54,6 +54,22 @@ export const COMPARISON_ROWS: { label: string; cells: readonly string[] }[] = [
     cells: ["✅", "✅", "❌", "✅", "✅", "❌"],
   },
   {
+    label: "Gesture keyboard (swipe typing)",
+    cells: ["✅", "❌", "❌", "❌", "❌", "❌"],
+  },
+  {
+    label: "Small screen / paged dashboards",
+    cells: ["✅", "✅", "❌", "❌", "❌", "❌"],
+  },
+  {
+    label: "Widget customisation (per widget)",
+    cells: ["✅", "Limited", "✅", "❌", "❌", "❌"],
+  },
+  {
+    label: "Default photo pack included",
+    cells: ["✅", "❌", "❌", "❌", "❌", "❌"],
+  },
+  {
     label: "Google Calendar",
     cells: ["✅", "✅", "✅", "✅", "✅", "❌"],
   },

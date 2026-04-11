@@ -6,7 +6,7 @@ export const metadata: Metadata = buildMetadata({
   title: "M2C2 Features — AI Voice, Face Recognition & More",
   titleAbsolute: true,
   description:
-    "Hey Piper (Claude), family face profiles, smart home hub, Kids Mode, mobile companion, local privacy, addons, and more — M2C2 by Anakatech.",
+    "Gesture swipe keyboard, multi-dashboard pages, widget customisation, tap-to-expand, Hey Piper, face profiles, smart home hub — smart mirror & Raspberry Pi display software by Anakatech.",
   path: "/features",
 });
 

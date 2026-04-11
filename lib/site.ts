@@ -8,7 +8,7 @@ export const SITE = {
   tagline: "Your home. Smarter.",
   taglineSecondary: "The smart mirror that actually knows you.",
   origin: "Perth, Western Australia",
-  url: "https://anakatech.com",
+  url: "https://m2c2.anakatechllc.com",
   docsUrl: DOCS_URL,
   github: "https://github.com/TorNation01",
   /** Primary public repo — update if your canonical repo differs */

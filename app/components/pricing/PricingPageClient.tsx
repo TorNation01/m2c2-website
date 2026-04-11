@@ -265,6 +265,13 @@ function SoftwareTiers({ layoutVariant }: { layoutVariant: "classic" | "compact"
         <ul className="mt-5 flex flex-1 flex-col gap-2.5 border-t border-[var(--color-border)] pt-5">
           <FeatureLine ok>Unlimited family profiles</FeatureLine>
           <FeatureLine ok>ALL widgets and features</FeatureLine>
+          <FeatureLine ok>Gesture swipe keyboard built-in</FeatureLine>
+          <FeatureLine ok>Multi-dashboard pages (swipe between views)</FeatureLine>
+          <FeatureLine ok>Widget show/hide customisation</FeatureLine>
+          <FeatureLine ok>10 default beautiful photos included</FeatureLine>
+          <FeatureLine ok>Tap-to-expand widgets</FeatureLine>
+          <FeatureLine ok>24h or 12h time format per user</FeatureLine>
+          <FeatureLine ok>Small screen mode (4&quot;–15&quot; displays)</FeatureLine>
           <FeatureLine ok>Addon marketplace (all addons)</FeatureLine>
           <FeatureLine ok>Kids Mode</FeatureLine>
           <FeatureLine ok>Smart Home Hub</FeatureLine>
@@ -298,6 +305,8 @@ function SoftwareTiers({ layoutVariant }: { layoutVariant: "classic" | "compact"
         <ul className="mt-6 flex flex-1 flex-col gap-2.5 border-t border-[var(--color-border)] pt-5">
           <FeatureLine ok>Everything in Pro</FeatureLine>
           <FeatureLine ok>Up to 5 mirrors in one home</FeatureLine>
+          <FeatureLine ok>Multiple screen sizes supported</FeatureLine>
+          <FeatureLine ok>Bedside, kitchen &amp; desk presets included</FeatureLine>
           <FeatureLine ok>Multi-mirror sync</FeatureLine>
           <FeatureLine ok>Cross-mirror announcements</FeatureLine>
           <FeatureLine ok>Priority email support</FeatureLine>
@@ -355,7 +364,7 @@ function HardwareKitsSection() {
         </Link>{" "}
         for the full experience.
       </p>
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {hardwarePreview.map((kit, i) => (
           <motion.article
             key={kit.id}

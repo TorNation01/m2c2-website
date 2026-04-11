@@ -6,7 +6,7 @@ export const metadata: Metadata = buildMetadata({
   title: "M2C2 vs DAKboard vs Echo Show — Full Comparison",
   titleAbsolute: true,
   description:
-    "M2C2 Pro vs DAKboard, MagicMirror², Echo Show 15, Skylight Calendar, and generic mirror kits — pricing, features, privacy, and total cost of ownership.",
+    "Compare M2C2 (gesture keyboard, small-screen dashboards, widgets) vs DAKboard, MagicMirror², Echo Show & more — pricing, privacy, TCO.",
   path: "/compare",
 });
 

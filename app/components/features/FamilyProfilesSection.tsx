@@ -13,6 +13,7 @@ const bullets = [
   "Recognises up to 8 family members",
   "Switches profile automatically on approach",
   "Personalised calendar, widgets and theme per person",
+  "24-hour or 12-hour AM/PM clock per user — switches instantly when the profile changes",
   "Guest mode for visitors",
   "Kids profiles with separate Kids Mode",
   "All processing 100% local — no cloud face data",

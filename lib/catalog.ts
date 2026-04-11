@@ -1,6 +1,6 @@
 /** Authoritative M2C2 store catalog — prices validated server-side at checkout */
 
-export type KitBadge = "Most Popular" | "Recommended" | "Best Value for Families" | "Premium";
+export type KitBadge = "Most Popular" | "Recommended" | "Best Value for Families" | "Premium" | "New";
 
 export type StoreKit = {
   slug: string;
@@ -32,6 +32,49 @@ export type StoreAddon = {
 };
 
 export const KITS: StoreKit[] = [
+  {
+    slug: "m2c2-bedside-kit",
+    name: "M2C2 Bedside Kit",
+    tagline: "Compact touchscreen for bedroom or kitchen bench",
+    shortDescription: '7" Pi touchscreen, case, SD with bedside preset, power — plus M2C2 Pro.',
+    description:
+      "Purpose-built for small-screen mode: official Raspberry Pi 7\" touchscreen, Pi 4 4GB, official display case with stand, 32GB SD with M2C2 pre-installed using the Bedside dashboard preset (paged clock, weather, calendar). Perfect for nightstands and kitchen counters — swipe between dashboard pages like your phone.",
+    priceAudCents: 19900,
+    badge: "New",
+    rating: 4.95,
+    reviewCount: 18,
+    includes: [
+      "Raspberry Pi 4 4GB",
+      '7" official Raspberry Pi touchscreen display',
+      "Official Pi case with display mount",
+      "32GB SD card (M2C2 pre-installed, bedside preset)",
+      "Official Pi USB-C power supply",
+      "M2C2 Pro license (1 device)",
+    ],
+    notIncluded: ["Battery backup", "Wall mount (case includes bench stand)"],
+    alsoNeed: ["Wi‑Fi or Ethernet"],
+    recommendedAddonIds: ["addon-usb-mic"],
+    overview:
+      "The 7\" official Raspberry Pi display is ideal for M2C2 small-screen mode — gesture keyboard, multi-page dashboards, and Hey Piper in a footprint that fits anywhere.",
+    includedDetail: [
+      "Raspberry Pi 4 Model B, 4GB — smooth UI for bedside and kitchen layouts",
+      "Official 7\" touchscreen — capacitive multi-touch, tested with M2C2 tap and swipe gestures",
+      "Official case integrates Pi + display with stable bench / counter stand",
+      "32GB endurance microSD with M2C2 image and Bedside preset (swipe between clock, weather, calendar pages)",
+      "Official 15W USB-C power (AU plug)",
+      "M2C2 Pro license — full features including gesture keyboard and widget customisation",
+    ],
+    specs: [
+      { label: "Display", value: '7" official Pi touchscreen (800×480)' },
+      { label: "Compute", value: "Raspberry Pi 4, 4GB" },
+      { label: "Touch", value: "Capacitive multi-touch" },
+      { label: "Storage", value: "32GB microSD (M2C2 + preset)" },
+      { label: "License", value: "M2C2 Pro (1 device)" },
+    ],
+    setupSummary:
+      "Assemble the official case per included leaflet, insert SD, connect power — on-screen wizard walks through Wi‑Fi, profile, and optional Hey Piper in minutes.",
+    galleryThemes: ["from-indigo-600/45 to-slate-900/50", "from-sky-500/35 to-blue-900/50", "from-violet-500/40 to-purple-900/45", "from-emerald-500/35 to-teal-900/45"],
+  },
   {
     slug: "m2c2-starter-kit",
     name: "M2C2 Starter Kit",
